@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Ejercicio 2</h1>
+    </header>
+    <section>
+        <h2>Enunciado</h2>
+        <p>
+            Declara un array de 100 números. Rellena el array con valores al azar. Muestra el contenido con <code>console.table</code>. Realiza un filtrado de datos, por ejemplo mostrando los valores de un determinado rango.
+        </p>
+        <form id="form-filtrar">
+            <label for="min">Valor mínimo:</label>
+            <input type="number" id="min" name="min" value="10" required>
+            <label for="max">Valor máximo:</label>
+            <input type="number" id="max" name="max" value="90" required>
+            <button type="submit">Filtrar</button>
+        </form>
+        <button id="generar">Generar array y mostrar en consola</button>
+        <div id="resultado" class="resultado">
+
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
