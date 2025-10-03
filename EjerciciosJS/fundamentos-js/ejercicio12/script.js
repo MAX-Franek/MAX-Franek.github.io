@@ -8,3 +8,4 @@ const pares = filtrarPares(numeros);
 const resultDiv = document.getElementById('resultado');
 resultDiv.textContent = `Números pares: ${pares.join(', ')}`;
 console.log(pares); // [2, 4, 6, 8, 10]
+
