@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Preferencias de Usuario con Cookies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Selecciona tus preferencias</h1>
+    <form id="preferencesForm">
+        <label>
+            <input type="checkbox" name="temaOscuro" id="temaOscuro">
+            Tema oscuro
+        </label><br>
+        <label>
+            <input type="checkbox" name="notificaciones" id="notificaciones">
+            Activar notificaciones
+        </label><br>
+        <label>
+            <input type="checkbox" name="guardarSesion" id="guardarSesion">
+            Guardar sesión
+        </label><br>
+        <button type="submit">Guardar preferencias</button>
+    </form>
+    <div id="mensaje"></div>
+    <script src="script.js"></script>
+</body>
+</html>
